@@ -1,0 +1,1 @@
+This page exists to comply with CANARIE's URL scheme. It appears to only be relevant to hosted services.
